@@ -1,0 +1,18 @@
+baseURL = "https://momeninavid534-crypto.github.io/"
+languageCode = "en-us"
+title = "Navid Momeni"
+theme = "PaperMod"
+defaultContentLanguage = "en"
+
+[languages]
+  [languages.en]
+    languageName = "English"
+    weight = 1
+    title = "Navid Momeni"
+    [params]
+	mainSections=["posts"]
+  [languages.fa]
+    languageName = "فارسی"
+    languageDirection = "rtl"
+    weight = 2
+    title = "نوید مؤمنی"
