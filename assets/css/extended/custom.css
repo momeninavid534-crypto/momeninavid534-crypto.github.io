@@ -3,13 +3,12 @@
   --entry: #11141f;
 }
 
-
 body {
-  background-color: #0a0c14;
+  background-color: #0a0c14 !important;
   background-image:
-    linear-gradient(rgba(0, 255, 170, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 255, 170, 0.07) 1px, transparent 1px);
-  background-size: 32px 32px;
+    linear-gradient(rgba(0, 255, 170, 0.25) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 170, 0.25) 1px, transparent 1px) !important;
+  background-size: 32px 32px !important;
 }
 
 .post-title, .page-header h1 {
