@@ -58,7 +58,7 @@ body::after {
   width: 280px;
   height: 100vh;
   background-image:
-    linear-gradient(to right, rgba(10, 12, 20, 0.2), #0a0c14 100%),
+    linear-gradient(to left, rgba(10, 12, 20, 0.2), #0a0c14 100%),
     url('/images/Electronic-Chip.gif');
   background-size: cover;
   background-position: center;
