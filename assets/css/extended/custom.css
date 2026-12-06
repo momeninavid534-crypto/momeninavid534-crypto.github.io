@@ -50,3 +50,25 @@ body::after {
     display: none;
   }
 }
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 100vh;
+  background-image:
+    linear-gradient(to right, rgba(10, 12, 20, 0.2), #0a0c14 100%),
+    url('/images/Electronic-Chip.gif');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.55;
+  z-index: -1;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  body::after {
+    display: none;
+  }
+}
